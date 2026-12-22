@@ -7,3 +7,4 @@ The game loads plugin item icons from https addresses, so the plugins point at t
 
 - `stone/`: stone building pieces, garage walls and the garage door
 - `vworkbench/`: vehicle workbench, vehicle key, handmade lockpick
+- `toolcupboard/`: tool cupboard
